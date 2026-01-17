@@ -1,0 +1,1 @@
+El repositorio Git se encuentra en el directorio /home/ubuntu/zapatillas_jyr. Para simular el enlace de un repositorio remoto, se proporcionará la ruta local del directorio .git.
